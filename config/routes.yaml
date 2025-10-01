@@ -1,0 +1,4 @@
+order_controllers:
+    resource: ../src/Order/UI/Http/Rest
+    type: attribute
+    prefix: api/
